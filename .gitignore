@@ -1,0 +1,27 @@
+# Kaggle Home Credit data: the competition rules forbid redistribution.
+# See data/README.md to download it.
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+*.zip
+
+# Training logs
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+
+# OS / editors
+.DS_Store
+._*
+Thumbs.db
+.vscode/
+.idea/

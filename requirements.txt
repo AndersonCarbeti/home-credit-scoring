@@ -1,0 +1,31 @@
+# Python 3.11. On macOS, LightGBM also needs OpenMP: brew install libomp
+
+# Data and modelling (the saved model needs these exact versions)
+numpy==2.4.6
+pandas==3.1.2
+pyarrow==26.0.1
+scikit-learn==1.9.1
+lightgbm==4.7.0
+xgboost==3.2.0
+joblib==1.6.0
+shap==0.51.0
+
+# Notebook and figures
+matplotlib==3.11.2
+seaborn==0.13.2
+jupyter==1.1.1
+
+# API
+fastapi==0.168.0
+uvicorn==0.56.0
+pydantic==2.14.4
+
+# Dashboard
+streamlit==1.68.0
+plotly==7.2.0
+requests==2.34.2
+
+# Tests and code quality
+pytest==9.2.0
+httpx2==2.18.1
+ruff==0.17.7
