@@ -200,6 +200,6 @@ home-credit-scoring/
 
 ## Author
 
-**Anderson Carbeti**, Data Scientist (OpenClassrooms Data Scientist path).
+**Anderson Carbeti**
 
 Code under the [MIT License](LICENSE). Data: Home Credit Group via Kaggle, not redistributed.
